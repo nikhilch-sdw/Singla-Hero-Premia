@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { ArrowRight } from 'lucide-react';
 import { MOTORCYCLES } from '../data/dealershipData';
 
 const ENQUIRY_TYPES = [
@@ -169,7 +170,7 @@ export function EnquiryForm({
         <textarea
           id={`${idPrefix}-message`}
           name="message"
-          rows={3}
+          rows={2}
           placeholder="Share any questions regarding variants, down payment, exchange, or test ride timing..."
           value={formState.message}
           onChange={handleChange}
@@ -177,8 +178,9 @@ export function EnquiryForm({
       </div>
 
       <div className="form-field form-field--full">
-        <button type="submit" className="btn-primary" style={{ width: '100%' }}>
-          Submit Enquiry
+        <button type="submit" className="btn-primary btn-submit">
+          <span>Submit Enquiry</span>
+          <ArrowRight size={16} aria-hidden="true" />
         </button>
       </div>
     </form>

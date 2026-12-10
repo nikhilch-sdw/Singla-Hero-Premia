@@ -1,9 +1,9 @@
 import React from 'react';
-import { MapPin, Phone, Mail, Clock } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, ExternalLink } from 'lucide-react';
 import { DEALERSHIP_INFO } from '../data/dealershipData';
 import { EnquiryForm } from './EnquiryForm';
 
-export function ContactSection({ selectedMotorcycle, onOpenTestRide }) {
+export function ContactSection({ selectedMotorcycle }) {
   return (
     <section className="section section-soft" id="contact">
       <div className="container">
@@ -18,11 +18,13 @@ export function ContactSection({ selectedMotorcycle, onOpenTestRide }) {
 
         <div className="contact-grid">
           <div className="contact-info-card">
-            <h3>Showroom &amp; Service Desk</h3>
-            <p className="contact-info-lead">
-              Visit our Okhla Phase 1 flagship showroom or reach out directly by phone or email for
-              priority assistance.
-            </p>
+            <div className="contact-card-head">
+              <h3>Showroom &amp; Service Desk</h3>
+              <p className="contact-info-lead">
+                Visit our Okhla Phase 1 flagship showroom or reach out directly by phone or email
+                for priority assistance.
+              </p>
+            </div>
 
             <ul className="contact-detail-list">
               <li className="contact-detail-item">
@@ -66,16 +68,30 @@ export function ContactSection({ selectedMotorcycle, onOpenTestRide }) {
               </li>
             </ul>
 
-            <button type="button" className="btn-primary" onClick={() => onOpenTestRide('')}>
-              Book a Test Ride Popup
-            </button>
+            <div className="contact-card-actions">
+              <a href={DEALERSHIP_INFO.phoneHref} className="btn-primary">
+                <Phone size={15} aria-hidden="true" />
+                <span>Call {DEALERSHIP_INFO.phoneDisplay}</span>
+              </a>
+              <a
+                href={DEALERSHIP_INFO.mapDirectionsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-outline"
+              >
+                <span>Get Directions</span>
+                <ExternalLink size={14} aria-hidden="true" />
+              </a>
+            </div>
           </div>
 
           <div className="enquiry-form-card">
-            <h3 style={{ fontSize: '1.25rem', marginBottom: '6px' }}>Send an Enquiry</h3>
-            <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginBottom: '20px' }}>
-              Select your motorcycle of interest and our team will respond promptly.
-            </p>
+            <div className="contact-card-head">
+              <h3>Send an Enquiry</h3>
+              <p className="contact-info-lead">
+                Select your motorcycle or scooter of interest and our advisor will respond promptly.
+              </p>
+            </div>
             <EnquiryForm
               selectedMotorcycle={selectedMotorcycle}
               defaultEnquiryType="On-Road Price Quote"

@@ -1,7 +1,7 @@
 import React from 'react';
 import { DEALERSHIP_INFO } from '../data/dealershipData';
 
-export function AboutSection({ onOpenTestRide }) {
+export function AboutSection() {
   return (
     <section className="section" id="about">
       <div className="container about-grid">
@@ -38,9 +38,9 @@ export function AboutSection({ onOpenTestRide }) {
           </p>
 
           <div style={{ marginTop: '24px' }}>
-            <button type="button" className="btn-primary" onClick={() => onOpenTestRide('')}>
+            <a href={DEALERSHIP_INFO.phoneHref} className="btn-primary">
               Schedule a Showroom Visit
-            </button>
+            </a>
           </div>
         </div>
       </div>

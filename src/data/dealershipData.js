@@ -253,30 +253,30 @@ export const WHY_CHOOSE_ITEMS = [
   {
     num: '01',
     icon: 'shield',
-    title: 'Authorized Hero Premia Outlet',
+    title: 'Authorized Premia Flagship',
     description:
-      'Official Hero MotoCorp Premia flagship dealership in Okhla Phase 1 delivering factory-direct motorcycles, transparent on-road pricing, and full manufacturer warranty.',
+      'Factory-direct Hero Premia motorcycles with transparent on-road pricing and official manufacturer warranty.',
   },
   {
     num: '02',
     icon: 'compass',
-    title: 'Curated Test Ride Fleet',
+    title: 'Dedicated Test Ride Fleet',
     description:
-      'Dedicated test-ride machines across the Mavrick 440, Harley-Davidson X440, Karizma XMR, Xpulse 210, and Xtreme lineup with specialist product advisors.',
+      'Back-to-back rides on the X440, Karizma XMR, Xpulse, and Xtreme lineup with product specialists.',
   },
   {
     num: '03',
     icon: 'creditCard',
-    title: 'Fast Finance & Fair Exchange',
+    title: 'Tailored Finance & Exchange',
     description:
-      'Same-day two-wheeler loan approvals through leading banking partners with minimal documentation, plus instant transparent valuation for your existing bike.',
+      'Rapid two-wheeler loan approvals with minimal paperwork and fair on-spot valuation for your old bike.',
   },
   {
     num: '04',
     icon: 'wrench',
-    title: 'Premia Certified 3S Workshop',
+    title: 'Certified Premia 3S Care',
     description:
-      'Equipped service bays staffed by Hero Premia master technicians using diagnostic tooling and 100% genuine spare parts and accessories.',
+      'Equipped service bays staffed by master technicians using diagnostic tooling and 100% genuine spares.',
   },
 ];
 

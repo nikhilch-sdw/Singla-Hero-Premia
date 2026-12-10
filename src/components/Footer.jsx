@@ -1,7 +1,7 @@
 import React from 'react';
 import { MapPin, Phone, Mail, Clock } from 'lucide-react';
 import { HeroPremiaLogo } from './HeroPremiaLogo';
-import { DEALERSHIP_INFO } from '../data/dealershipData';
+import { DEALERSHIP_INFO, MOTORCYCLES } from '../data/dealershipData';
 
 const QUICK_LINKS = [
   { label: 'Home', href: '#home' },
@@ -27,7 +27,8 @@ export function Footer({ onOpenLegal }) {
     <footer className="footer" id="footer">
       <div className="container">
         <div className="footer-grid">
-          <div>
+          {/* Column 1: Brand Identity */}
+          <div className="footer-brand-col">
             <a
               href="#home"
               onClick={(e) => handleSmoothScroll(e, '#home')}
@@ -36,9 +37,8 @@ export function Footer({ onOpenLegal }) {
               <HeroPremiaLogo variant="light" showDealership />
             </a>
             <p className="footer-brand-desc">
-              Authorized Hero MotoCorp Premia dealership offering Mavrick 440, Harley-Davidson X440,
-              Karizma XMR, Xpulse 210, Xtreme 250R, transparent finance, and certified 3S service in
-              New Delhi.
+              Authorized Hero MotoCorp Premia dealership in Okhla Phase 1, New Delhi — offering
+              flagship motorcycles, electric mobility, transparent finance, and certified 3S care.
             </p>
             <div className="footer-socials">
               <a
@@ -46,7 +46,7 @@ export function Footer({ onOpenLegal }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="footer-social-btn footer-social-btn--instagram"
-                aria-label="Instagram"
+                aria-label="Follow Singla Hero Premia on Instagram"
               >
                 <svg
                   width="15"
@@ -70,7 +70,7 @@ export function Footer({ onOpenLegal }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="footer-social-btn footer-social-btn--facebook"
-                aria-label="Facebook"
+                aria-label="Follow Singla Hero Premia on Facebook"
               >
                 <svg
                   width="15"
@@ -90,6 +90,7 @@ export function Footer({ onOpenLegal }) {
             </div>
           </div>
 
+          {/* Column 2: Navigation */}
           <div>
             <h3 className="footer-heading">Quick Links</h3>
             <ul className="footer-links">
@@ -103,23 +104,46 @@ export function Footer({ onOpenLegal }) {
             </ul>
           </div>
 
+          {/* Column 3: Premia Lineup */}
+          <div>
+            <h3 className="footer-heading">Premia Lineup</h3>
+            <ul className="footer-links">
+              {MOTORCYCLES.slice(0, 6).map((bike) => (
+                <li key={bike.id}>
+                  <a href="#motorcycles" onClick={(e) => handleSmoothScroll(e, '#motorcycles')}>
+                    {bike.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Column 4: Showroom Desk */}
           <div>
             <h3 className="footer-heading">Showroom Contact</h3>
             <ul className="footer-contact-list">
               <li>
-                <MapPin size={17} aria-hidden="true" />
+                <span className="footer-contact-icon" aria-hidden="true">
+                  <MapPin size={15} />
+                </span>
                 <span>{DEALERSHIP_INFO.address}</span>
               </li>
               <li>
-                <Phone size={17} aria-hidden="true" />
+                <span className="footer-contact-icon" aria-hidden="true">
+                  <Phone size={15} />
+                </span>
                 <a href={DEALERSHIP_INFO.phoneHref}>{DEALERSHIP_INFO.phoneDisplay}</a>
               </li>
               <li>
-                <Mail size={17} aria-hidden="true" />
+                <span className="footer-contact-icon" aria-hidden="true">
+                  <Mail size={15} />
+                </span>
                 <a href={`mailto:${DEALERSHIP_INFO.email}`}>{DEALERSHIP_INFO.email}</a>
               </li>
               <li>
-                <Clock size={17} aria-hidden="true" />
+                <span className="footer-contact-icon" aria-hidden="true">
+                  <Clock size={15} />
+                </span>
                 <span>{DEALERSHIP_INFO.hours}</span>
               </li>
             </ul>
@@ -138,6 +162,9 @@ export function Footer({ onOpenLegal }) {
             >
               Privacy Policy
             </button>
+            <span className="footer-legal-sep" aria-hidden="true">
+              &middot;
+            </span>
             <button
               type="button"
               className="footer-legal-btn"

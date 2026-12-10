@@ -12,7 +12,7 @@ const NAV_LINKS = [
   { label: 'Contact Us', href: '#contact' },
 ];
 
-export function Header({ onOpenTestRide }) {
+export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const handleNavClick = (e, href) => {
@@ -40,12 +40,12 @@ export function Header({ onOpenTestRide }) {
             </span>
           </div>
 
-          <div className="top-bar-group">
+          <div className="top-bar-group top-bar-right">
             <a href={DEALERSHIP_INFO.phoneHref} className="top-bar-item">
               <Phone size={13} aria-hidden="true" />
               <span>{DEALERSHIP_INFO.phoneDisplay}</span>
             </a>
-            <a href={`mailto:${DEALERSHIP_INFO.email}`} className="top-bar-item">
+            <a href={`mailto:${DEALERSHIP_INFO.email}`} className="top-bar-item top-bar-email">
               <Mail size={13} aria-hidden="true" />
               <span>{DEALERSHIP_INFO.email}</span>
             </a>
@@ -119,13 +119,23 @@ export function Header({ onOpenTestRide }) {
                   </a>
                 </li>
               ))}
+              <li className="nav-mobile-cta">
+                <a
+                  href={DEALERSHIP_INFO.phoneHref}
+                  className="btn-primary"
+                  onClick={() => setMenuOpen(false)}
+                >
+                  <Phone size={15} aria-hidden="true" />
+                  <span>Book a Test Ride</span>
+                </a>
+              </li>
             </ul>
           </nav>
 
           <div className="nav-actions">
-            <button type="button" className="btn-primary" onClick={() => onOpenTestRide('')}>
+            <a href={DEALERSHIP_INFO.phoneHref} className="btn-primary">
               Book a Test Ride
-            </button>
+            </a>
             <button
               type="button"
               className="nav-toggle"

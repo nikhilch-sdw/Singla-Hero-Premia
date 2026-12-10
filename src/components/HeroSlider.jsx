@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight, ArrowRight } from 'lucide-react';
-import { HERO_SLIDES } from '../data/dealershipData';
+import { DEALERSHIP_INFO, HERO_SLIDES } from '../data/dealershipData';
 
-export function HeroSlider({ onOpenTestRide }) {
+export function HeroSlider() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
 
@@ -14,11 +14,7 @@ export function HeroSlider({ onOpenTestRide }) {
     return () => clearInterval(timer);
   }, [isPaused]);
 
-  const handleAction = (action) => {
-    if (action === 'open-test-ride') {
-      onOpenTestRide('');
-      return;
-    }
+  const handleScrollAction = (action) => {
     const targetId = action === 'scroll-contact' ? '#contact' : '#motorcycles';
     const el = document.querySelector(targetId);
     if (el) {
@@ -62,21 +58,35 @@ export function HeroSlider({ onOpenTestRide }) {
                   <HeadingTag className="hero-title">{slide.title}</HeadingTag>
                   <p className="hero-desc">{slide.description}</p>
                   <div className="hero-cta-row">
-                    <button
-                      type="button"
-                      className="btn-primary"
-                      onClick={() => handleAction(slide.ctaAction)}
-                    >
-                      <span>{slide.ctaLabel}</span>
-                      <ArrowRight size={16} aria-hidden="true" />
-                    </button>
-                    <button
-                      type="button"
-                      className="btn-outline btn-outline--light"
-                      onClick={() => handleAction(slide.secondaryAction)}
-                    >
-                      {slide.secondaryLabel}
-                    </button>
+                    {slide.ctaAction === 'open-test-ride' ? (
+                      <a href={DEALERSHIP_INFO.phoneHref} className="btn-primary">
+                        <span>{slide.ctaLabel}</span>
+                        <ArrowRight size={16} aria-hidden="true" />
+                      </a>
+                    ) : (
+                      <button
+                        type="button"
+                        className="btn-primary"
+                        onClick={() => handleScrollAction(slide.ctaAction)}
+                      >
+                        <span>{slide.ctaLabel}</span>
+                        <ArrowRight size={16} aria-hidden="true" />
+                      </button>
+                    )}
+
+                    {slide.secondaryAction === 'open-test-ride' ? (
+                      <a href={DEALERSHIP_INFO.phoneHref} className="btn-outline btn-outline--light">
+                        {slide.secondaryLabel}
+                      </a>
+                    ) : (
+                      <button
+                        type="button"
+                        className="btn-outline btn-outline--light"
+                        onClick={() => handleScrollAction(slide.secondaryAction)}
+                      >
+                        {slide.secondaryLabel}
+                      </button>
+                    )}
                   </div>
                 </div>
               </div>
