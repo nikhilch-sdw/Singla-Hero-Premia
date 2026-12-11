@@ -49,7 +49,12 @@ export function HeroSlider() {
               className={`hero-slide ${isActive ? 'is-active' : ''}`}
               aria-hidden={!isActive}
             >
-              <img src={slide.image} alt={slide.alt} className="hero-bg" />
+              <img
+                src={slide.image}
+                alt={slide.alt}
+                className="hero-bg"
+                style={{ objectPosition: slide.objectPosition || 'center' }}
+              />
               <div className="hero-scrim" aria-hidden="true" />
               <div className="container hero-content-wrap">
                 <div className="hero-text-box">

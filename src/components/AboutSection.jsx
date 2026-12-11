@@ -8,8 +8,8 @@ export function AboutSection() {
         <div className="about-media">
           <div className="about-img-wrap">
             <img
-              src="/images/showroom/about-showroom.jpg"
-              alt="Singla Hero Premia showroom interior and consultation lounge in Okhla Phase 1"
+              src="/images/showroom/client-customer-desk.jpg"
+              alt="Singla Hero Premia showroom interior and customer lounge in Okhla Phase 1"
               loading="lazy"
             />
           </div>
