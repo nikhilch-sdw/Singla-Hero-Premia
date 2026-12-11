@@ -26,8 +26,8 @@ export const HERO_SLIDES = [
     ctaAction: 'scroll-motorcycles',
     secondaryLabel: 'Book a Test Ride',
     secondaryAction: 'open-test-ride',
-    image: '/images/showroom/client-facade.jpg',
-    objectPosition: 'center 42%',
+    image: '/images/hero/hero-banner-facade.jpg',
+    objectPosition: 'center center',
     alt: 'Singla Hero Premia flagship showroom exterior in Okhla Phase 1, New Delhi',
   },
   {
@@ -40,9 +40,9 @@ export const HERO_SLIDES = [
     ctaAction: 'open-test-ride',
     secondaryLabel: 'View Lineup',
     secondaryAction: 'scroll-motorcycles',
-    image: '/images/showroom/client-harley-bay.jpg',
-    objectPosition: 'center 68%',
-    alt: 'Harley-Davidson X440 display bay inside Singla Hero Premia showroom',
+    image: '/images/hero/hero-banner-roadster.jpg',
+    objectPosition: 'center center',
+    alt: '440cc roadster and streetfighter motorcycles displayed inside Hero Premia showroom',
   },
   {
     id: 'slide-3',
@@ -54,9 +54,9 @@ export const HERO_SLIDES = [
     ctaAction: 'scroll-motorcycles',
     secondaryLabel: 'Contact Dealership',
     secondaryAction: 'scroll-contact',
-    image: '/images/showroom/client-xpulse-bay.jpg',
-    objectPosition: 'center 64%',
-    alt: 'Hero Xpulse 210 and Xoom 160 display inside Singla Hero Premia showroom',
+    image: '/images/hero/hero-banner-sport.jpg',
+    objectPosition: 'center center',
+    alt: 'Sports tourer and adventure dual-sport motorcycles displayed inside Hero Premia showroom',
   },
 ];
 
@@ -287,32 +287,56 @@ export const GALLERY_ITEMS = [
   {
     id: 'gal-1',
     src: '/images/showroom/client-facade.jpg',
+    objectPosition: 'center 42%',
     caption: 'Singla Hero Premia Flagship Showroom — Okhla Phase 1',
   },
   {
     id: 'gal-2',
     src: '/images/showroom/client-harley-bay.jpg',
+    objectPosition: 'center 72%',
     caption: 'Harley-Davidson X440 & Roadster Display Bay',
   },
   {
     id: 'gal-3',
     src: '/images/showroom/client-xpulse-bay.jpg',
+    objectPosition: 'center 68%',
     caption: 'Hero Xpulse 210 & Xoom 160 Showcase Floor',
   },
   {
     id: 'gal-4',
     src: '/images/showroom/client-xtreme-lounge.jpg',
+    objectPosition: 'center 58%',
     caption: 'Xtreme Motorcycle Display & Customer Lounge',
   },
   {
     id: 'gal-5',
     src: '/images/showroom/client-vida-zone.jpg',
+    objectPosition: 'center 78%',
     caption: 'VIDA Electric Mobility Display Zone',
   },
   {
     id: 'gal-6',
     src: '/images/showroom/client-kiosk-lounge.jpg',
+    objectPosition: 'center 58%',
     caption: 'Digital Configurator Kiosk & Consultation Lounge',
+  },
+  {
+    id: 'gal-7',
+    src: '/images/showroom/client-customer-desk.jpg',
+    objectPosition: 'center 52%',
+    caption: 'Customer Consultation & Showroom Lounge',
+  },
+  {
+    id: 'gal-8',
+    src: '/images/showroom/client-feature-wall.jpg',
+    objectPosition: 'center 50%',
+    caption: 'Architectural Feature Wall Inside Singla Hero Premia',
+  },
+  {
+    id: 'gal-9',
+    src: '/images/showroom/client-facade-alt.jpg',
+    objectPosition: 'center 46%',
+    caption: 'Hero PREMIA Showroom Entrance — Okhla Phase 1',
   },
 ];
 

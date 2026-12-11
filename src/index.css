@@ -917,7 +917,7 @@ textarea {
   position: relative;
   border-radius: var(--radius-md);
   overflow: hidden;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1 / 1;
   background: var(--bg-dark);
   box-shadow: var(--shadow-sm);
   cursor: pointer;

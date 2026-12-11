@@ -1,7 +1,16 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { GALLERY_ITEMS } from '../data/dealershipData';
 
+const INITIAL_GALLERY_COUNT = 6;
+
 export function GallerySection({ onOpenLightbox }) {
+  const [showAll, setShowAll] = useState(false);
+
+  const hasMore = GALLERY_ITEMS.length > INITIAL_GALLERY_COUNT;
+  const visibleItems = showAll
+    ? GALLERY_ITEMS
+    : GALLERY_ITEMS.slice(0, INITIAL_GALLERY_COUNT);
+
   return (
     <section className="section" id="gallery">
       <div className="container">
@@ -15,7 +24,7 @@ export function GallerySection({ onOpenLightbox }) {
         </div>
 
         <div className="gallery-grid">
-          {GALLERY_ITEMS.map((item, idx) => (
+          {visibleItems.map((item, idx) => (
             <figure
               key={item.id}
               className="gallery-card"
@@ -30,10 +39,27 @@ export function GallerySection({ onOpenLightbox }) {
                 }
               }}
             >
-              <img src={item.src} alt={item.caption} loading="lazy" />
+              <img
+                src={item.src}
+                alt={item.caption}
+                loading="lazy"
+                style={{ objectPosition: item.objectPosition || 'center' }}
+              />
             </figure>
           ))}
         </div>
+
+        {hasMore && (
+          <div className="lineup-view-all-wrap">
+            <button
+              type="button"
+              className="btn-primary"
+              onClick={() => setShowAll((prev) => !prev)}
+            >
+              {showAll ? 'Show Less' : 'View All'}
+            </button>
+          </div>
+        )}
       </div>
     </section>
   );
