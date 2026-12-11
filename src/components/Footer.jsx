@@ -87,6 +87,16 @@ export function Footer({ onOpenLegal }) {
                 </svg>
                 <span>Facebook</span>
               </a>
+              <a
+                href={DEALERSHIP_INFO.mapDirectionsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer-social-btn footer-social-btn--maps"
+                aria-label="Open Singla Hero Premia location on Google Maps"
+              >
+                <MapPin size={15} aria-hidden="true" />
+                <span>Google Maps</span>
+              </a>
             </div>
           </div>
 

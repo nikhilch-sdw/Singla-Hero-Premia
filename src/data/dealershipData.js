@@ -8,9 +8,9 @@ export const DEALERSHIP_INFO = {
   email: 'premia.singla.okhla@heromotocorp.biz',
   hours: 'Mon – Sun: 9:30 AM – 8:00 PM',
   mapEmbedUrl:
-    'https://www.google.com/maps?q=F-89%2F14,+Pocket+F,+Okhla+Industrial+Area+Phase+1,+New+Delhi+110020&output=embed',
+    'https://www.google.com/maps?q=Singla+Agencies+Hero+Premia+F-89%2F14+Okhla+Industrial+Area+Phase+1+New+Delhi+110020&output=embed',
   mapDirectionsUrl:
-    'https://www.google.com/maps/search/?api=1&query=F-89%2F14+Okhla+Industrial+Area+Phase+1+New+Delhi+110020',
+    'https://www.google.com/maps/search/?api=1&query=Singla+Agencies+Hero+Premia+F-89%2F14+Okhla+Industrial+Area+Phase+1+New+Delhi+110020',
   instagramUrl: 'https://www.instagram.com/singla_hero_premia_okhla_/',
   facebookUrl: 'https://www.facebook.com/profile.php?id=61573987312418',
 };
